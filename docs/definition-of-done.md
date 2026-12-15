@@ -11,3 +11,5 @@
 - Document installation, requirements and limitations; package a downloadable macOS app under 0BSD.
 
 Non-goals: orchestration, MCP, remote hosts, plugins, cloning and snapshots for v0.1.
+
+All changes must also satisfy the engineering definition of done in [AGENTS.md](../AGENTS.md).
